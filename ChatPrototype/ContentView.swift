@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack(spacing: 25) {
             HStack {
-                Text("What are you?")
+                Text("🧐 What are you?")
                     .padding()
                     .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
@@ -33,7 +33,7 @@ struct ContentView: View {
             }
             HStack {
                 Spacer()
-                Text("Yes, a string!")
+                Text("😆 Yes, a string!")
                     .padding()
                     .background(Color.blue, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
@@ -53,7 +53,7 @@ struct ContentView: View {
                     .shadow(radius: 4)
             }
             HStack {
-                Text("Wow, that sounds amazing!")
+                Text("🤯 No Way!")
                     .padding()
                     .background(Color.mint, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
