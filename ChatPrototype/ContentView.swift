@@ -21,7 +21,7 @@ struct ContentView: View {
                 Spacer()
                 Text("I'm a string!")
                     .padding()
-                    .background(Color.teal, in: RoundedRectangle(cornerRadius: 8))
+                    .background(Color.blue, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
             }
             HStack {
@@ -35,7 +35,7 @@ struct ContentView: View {
                 Spacer()
                 Text("😆 Yes, a string!")
                     .padding()
-                    .background(Color.blue, in: RoundedRectangle(cornerRadius: 8))
+                    .background(Color.cyan, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
             }
             HStack {
@@ -49,15 +49,22 @@ struct ContentView: View {
                 Spacer()
                 Text("Yup! And so are you!")
                     .padding()
-                    .background(Color.purple, in: RoundedRectangle(cornerRadius: 8))
+                    .background(Color.green, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
             }
             HStack {
                 Text("🤯 No Way!")
                     .padding()
-                    .background(Color.mint, in: RoundedRectangle(cornerRadius: 8))
+                    .background(Color.pink, in: RoundedRectangle(cornerRadius: 8))
                     .shadow(radius: 4)
                 Spacer()
+            }
+            HStack {
+                Spacer()
+                Text("😎 Yes!")
+                    .padding()
+                    .background(Color.mint, in: RoundedRectangle(cornerRadius: 8))
+                    .shadow(radius: 4)
             }
         }
         .padding()
