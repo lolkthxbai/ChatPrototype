@@ -1,4 +1,4 @@
-#  # Hello, SwiftUI
+# Hello, SwiftUI
 
 My implementation of Apple's **Hello, SwiftUI** tutorial from the **Develop in Swift** curriculum. This project was completed as part of **COP2654 – iPhone Application Development I** at Miami Dade College and includes additional modifications beyond the original tutorial requirements.
 
